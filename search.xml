@@ -1,6 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
+    <title>CS61C Lecture 1 - Number Representation</title>
+    <url>/CS61C/Lecture-Notes/cs61c/</url>
+    <content><![CDATA[本节要点
+二进制表示
+有符号数与无符号数
+补码表示法
+
+内容笔记1. 二进制基础计算机使用二进制是因为…
+2. 补码表示补码的计算方法：取反加一
+$$-x &#x3D; \sim x + 1$$
+重要公式
+
+
+概念
+公式
+
+
+
+n位无符号数范围
+$[0, 2^n - 1]$
+
+
+n位有符号数范围
+$[-2^{n-1}, 2^{n-1} - 1]$
+
+
+课后思考
+为什么补码可以统一加减法？
+…
+
+相关资源
+课程视频
+课程 PPT
+
+]]></content>
+      <categories>
+        <category>CS61C</category>
+        <category>Lecture Notes</category>
+      </categories>
+      <tags>
+        <tag>计算机组成</tag>
+        <tag>数字表示</tag>
+        <tag>二进制</tag>
+      </tags>
+  </entry>
+  <entry>
     <title>LeetCode 1. 两数之和</title>
     <url>/LeetCode/%E6%95%B0%E7%BB%84/LeetCode-1-%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/</url>
     <content><![CDATA[题目描述给定一个整数数组 nums 和一个整数目标值 target，请你在该数组中找出和为目标值的那两个整数，并返回它们的数组下标。
@@ -45,52 +91,6 @@ O(n)
         <tag>数组</tag>
         <tag>哈希表</tag>
         <tag>简单</tag>
-      </tags>
-  </entry>
-  <entry>
-    <title>CS61C Lecture 1 - Number Representation</title>
-    <url>/CS61C/Lecture-Notes/cs61c/</url>
-    <content><![CDATA[本节要点
-二进制表示
-有符号数与无符号数
-补码表示法
-
-内容笔记1. 二进制基础计算机使用二进制是因为…
-2. 补码表示补码的计算方法：取反加一
-$$-x &#x3D; \sim x + 1$$
-重要公式
-
-
-概念
-公式
-
-
-
-n位无符号数范围
-$[0, 2^n - 1]$
-
-
-n位有符号数范围
-$[-2^{n-1}, 2^{n-1} - 1]$
-
-
-课后思考
-为什么补码可以统一加减法？
-…
-
-相关资源
-课程视频
-课程 PPT
-
-]]></content>
-      <categories>
-        <category>CS61C</category>
-        <category>Lecture Notes</category>
-      </categories>
-      <tags>
-        <tag>计算机组成</tag>
-        <tag>数字表示</tag>
-        <tag>二进制</tag>
       </tags>
   </entry>
 </search>
