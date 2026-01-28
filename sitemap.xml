@@ -65,27 +65,6 @@
 
   
   <url>
-    <loc>https://ok3r1n.github.io/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/</loc>
-    <lastmod>2026-01-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ok3r1n.github.io/tags/%E6%95%B0%E5%AD%97%E8%A1%A8%E7%A4%BA/</loc>
-    <lastmod>2026-01-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://ok3r1n.github.io/tags/%E4%BA%8C%E8%BF%9B%E5%88%B6/</loc>
-    <lastmod>2026-01-28</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://ok3r1n.github.io/tags/%E6%95%B0%E7%BB%84/</loc>
     <lastmod>2026-01-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -106,14 +85,28 @@
     <priority>0.2</priority>
   </url>
   
-
-  
   <url>
-    <loc>https://ok3r1n.github.io/categories/CS61C/</loc>
+    <loc>https://ok3r1n.github.io/tags/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90/</loc>
     <lastmod>2026-01-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
+  
+  <url>
+    <loc>https://ok3r1n.github.io/tags/%E6%95%B0%E5%AD%97%E8%A1%A8%E7%A4%BA/</loc>
+    <lastmod>2026-01-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ok3r1n.github.io/tags/%E4%BA%8C%E8%BF%9B%E5%88%B6/</loc>
+    <lastmod>2026-01-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+
   
   <url>
     <loc>https://ok3r1n.github.io/categories/LeetCode/</loc>
@@ -123,7 +116,7 @@
   </url>
   
   <url>
-    <loc>https://ok3r1n.github.io/categories/CS61C/Lecture-Notes/</loc>
+    <loc>https://ok3r1n.github.io/categories/CS61C/</loc>
     <lastmod>2026-01-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -131,6 +124,13 @@
   
   <url>
     <loc>https://ok3r1n.github.io/categories/LeetCode/%E6%95%B0%E7%BB%84/</loc>
+    <lastmod>2026-01-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://ok3r1n.github.io/categories/CS61C/Lecture-Notes/</loc>
     <lastmod>2026-01-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
