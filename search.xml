@@ -1,96 +1,201 @@
 <?xml version="1.0" encoding="utf-8"?>
 <search>
   <entry>
-    <title>LeetCode 1. 两数之和</title>
-    <url>/LeetCode/%E6%95%B0%E7%BB%84/LeetCode-1-%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/</url>
-    <content><![CDATA[题目描述给定一个整数数组 nums 和一个整数目标值 target，请你在该数组中找出和为目标值的那两个整数，并返回它们的数组下标。
-解题思路方法一：暴力枚举两层循环遍历所有可能的组合。
+    <title>欢迎来到 Rkazusa 的知识库</title>
+    <url>/uncategorized/index-guide/</url>
+    <content><![CDATA[<style>
+  /* 1. 全局背景：建议使用一张深色或极简风的图片作为背景，呼应冬马头像 */
+  body {
+    background: url("/images/touma.jpg") !important; /* 请确保 D:\my-note\source\images\touma.jpg 存在 */
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    background-position: center !important;
+    background-size: cover !important;
+  }
 
-时间复杂度：O(n²)
-空间复杂度：O(1)
+  /* 2. 内容区域透明化：让背景隐约可见 */
+  .main-inner, 
+  .header-inner, 
+  .post-block, 
+  .sidebar-inner, 
+  .footer-inner,
+  .comments {
+    background: rgba(255, 255, 255, 0.7) !important; /* 降低不透明度至 0.7 */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2) !important;
+    border-radius: 15px !important;
+    backdrop-filter: blur(4px); /* 内容区微弱毛玻璃 */
+  }
 
-方法二：哈希表遍历数组时，用哈希表记录已遍历元素的值和下标。对于当前元素，检查 target - nums[i] 是否在哈希表中。
+  /* 3. 侧边栏头像美化：为冬马头像增加蓝色呼吸发光效果 */
+  .site-author-image {
+    border: 2px solid #3b82f6 !important;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+    transition: transform 0.5s ease-in-out;
+  }
+  .site-author-image:hover {
+    transform: rotate(360deg); /* 悬停旋转 */
+  }
 
-时间复杂度：O(n)
-空间复杂度：O(n)
+  /* 4. 头部导航栏透明化 */
+  .site-brand-container {
+    background: rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(8px);
+  }
 
-代码实现class Solution &#123;public:    vector&lt;int&gt; twoSum(vector&lt;int&gt;&amp; nums, int target) &#123;        unordered_map&lt;int, int&gt; map;        for (int i = 0; i &lt; nums.size(); i++) &#123;            if (map.count(target - nums[i])) &#123;                return &#123;map[target - nums[i]], i&#125;;            &#125;            map[nums[i]] = i;        &#125;        return &#123;&#125;;    &#125;&#125;;
+  /* 5. 首页卡片容器布局 */
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
 
-复杂度分析
+  /* 6. 卡片视觉设计：增强磨砂玻璃质感 */
+  .nav-card {
+    background: rgba(255, 255, 255, 0.8) !important;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    text-decoration: none !important;
+    color: #222 !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(12px);
+  }
 
+  .nav-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    border-color: #3b82f6 !important;
+    background: rgba(255, 255, 255, 0.9) !important;
+  }
 
-方法
-时间复杂度
-空间复杂度
+  .nav-card i {
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    display: block;
+    color: #3b82f6;
+  }
 
+  .nav-card h3 {
+    margin: 10px 0;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #1a1a1a;
+  }
 
+  .nav-card p {
+    font-size: 0.95em;
+    color: #444;
+    line-height: 1.5;
+  }
+</style>
 
-暴力枚举
-O(n²)
-O(1)
+<div class="card-container">
+  <a href="/categories/自学记录/CPP/" class="nav-card">
+    <i class="fa fa-code"></i>
+    <h3>C++ 核心笔记</h3>
+    <p>从语法基础到 STL、C++20 新特性</p>
+  </a>
 
+  <a href="/categories/自学记录/CS61C/" class="nav-card">
+    <i class="fa fa-microchip"></i>
+    <h3>CS61C 硬件基础</h3>
+    <p>计算机组成原理、RISC-V 与内存层级</p>
+  </a>
 
-哈希表
-O(n)
-O(n)
+  <a href="/categories/考研整理/数学/" class="nav-card">
+    <i class="fa fa-calculator"></i>
+    <h3>考研数学整理</h3>
+    <p>高等数学、线性代数、概率论公式汇总</p>
+  </a>
 
+  <a href="/categories/自学记录/力扣刷题/" class="nav-card">
+    <i class="fa fa-laptop-code"></i>
+    <h3>力扣刷题日记</h3>
+    <p>算法面试题分类拆解与思路总结</p>
+  </a>
+</div>
 
-总结这道题是哈希表的经典应用，核心思想是用空间换时间。
+<hr>
+<blockquote>
+<p><strong>💡 快速指引</strong>：点击上方卡片进入专题。侧边栏头像已更新，可悬停交互。</p>
+</blockquote>
+]]></content>
+  </entry>
+  <entry>
+    <title>C++ 学习路线与环境搭建</title>
+    <url>/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CPP/C-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/</url>
+    <content><![CDATA[<p>这是我的 C++ 自学模块首页。</p>
+<h2 id="学习计划"><a href="#学习计划" class="headerlink" title="学习计划"></a>学习计划</h2><ul>
+<li><input disabled="" type="checkbox"> 基础语法</li>
+<li><input disabled="" type="checkbox"> STL 容器</li>
+<li><input disabled="" type="checkbox"> 智能指针</li>
+</ul>
+<blockquote>
+<p>提示：该文章已自动归类到“自学记录”下的“CPP”子类中。</p>
+</blockquote>
 ]]></content>
       <categories>
-        <category>LeetCode</category>
-        <category>数组</category>
+        <category>自学记录</category>
+        <category>CPP</category>
       </categories>
       <tags>
-        <tag>数组</tag>
-        <tag>哈希表</tag>
-        <tag>简单</tag>
+        <tag>CPP</tag>
+        <tag>学习路线</tag>
       </tags>
   </entry>
   <entry>
-    <title>CS61C Lecture 1 - Number Representation</title>
-    <url>/CS61C/Lecture-Notes/cs61c/</url>
-    <content><![CDATA[本节要点
-二进制表示
-有符号数与无符号数
-补码表示法
-
-内容笔记1. 二进制基础计算机使用二进制是因为…
-2. 补码表示补码的计算方法：取反加一
-$$-x &#x3D; \sim x + 1$$
-重要公式
-
-
-概念
-公式
-
-
-
-n位无符号数范围
-$[0, 2^n - 1]$
-
-
-n位有符号数范围
-$[-2^{n-1}, 2^{n-1} - 1]$
-
-
-课后思考
-为什么补码可以统一加减法？
-…
-
-相关资源
-课程视频
-课程 PPT
-
+    <title>CS61C 计算机组成原理笔记</title>
+    <url>/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CS61C/CS61C-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E7%AC%94%E8%AE%B0/</url>
+    <content><![CDATA[<p>记录伯克利 CS61C 课程的学习过程。</p>
+<h2 id="核心知识点"><a href="#核心知识点" class="headerlink" title="核心知识点"></a>核心知识点</h2><ol>
+<li>C Language</li>
+<li>RISC-V Assembly</li>
+<li>Memory Hierarchy</li>
+</ol>
 ]]></content>
       <categories>
+        <category>自学记录</category>
         <category>CS61C</category>
-        <category>Lecture Notes</category>
       </categories>
       <tags>
-        <tag>计算机组成</tag>
-        <tag>数字表示</tag>
-        <tag>二进制</tag>
+        <tag>计算机架构</tag>
+        <tag>RISC-V</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>力扣刷题：两数之和</title>
+    <url>/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98%EF%BC%9A%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/</url>
+    <content><![CDATA[<h2 id="题目描述"><a href="#题目描述" class="headerlink" title="题目描述"></a>题目描述</h2><p>给定一个整数数组 <code>nums</code> 和一个整数目标值 <code>target</code>…</p>
+<h2 id="解题思路"><a href="#解题思路" class="headerlink" title="解题思路"></a>解题思路</h2><p>使用哈希表可以将时间复杂度优化至 $O(n)$。</p>
+<pre><code class="language-cpp">// 示例代码
+</code></pre>
+]]></content>
+      <categories>
+        <category>自学记录</category>
+        <category>力扣刷题</category>
+      </categories>
+      <tags>
+        <tag>算法</tag>
+        <tag>数组</tag>
+        <tag>哈希表</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>考研数学：高等数学公式汇总</title>
+    <url>/%E8%80%83%E7%A0%94%E6%95%B4%E7%90%86/%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%9A%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F%E6%B1%87%E6%80%BB/</url>
+    <content><![CDATA[<p>这里汇总考研数学的高频公式。</p>
+<h2 id="泰勒公式"><a href="#泰勒公式" class="headerlink" title="泰勒公式"></a>泰勒公式</h2><p>当 $x \to 0$ 时：<br>$$ e^x &#x3D; 1 + x + \frac{x^2}{2!} + \dots + \frac{x^n}{n!} + o(x^n) $$</p>
+]]></content>
+      <categories>
+        <category>考研整理</category>
+        <category>数学</category>
+      </categories>
+      <tags>
+        <tag>考研</tag>
+        <tag>高数</tag>
       </tags>
   </entry>
 </search>

@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.1.1/animate.min.css" integrity="sha256-PR7ttpcvz8qrF57fur/yAx1qXMFJeJFiA6pSzWi0OIE=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"ok3r1n.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":false,"style":"mac"},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"ok3r1n.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.27.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"always","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":"mac","show_result":true},"fold":{"enable":false,"height":500},"language":false,"highlight_theme":"tomorrow-night-eighties"},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":true,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.xml","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false,"trigger":"auto"}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="重新出发">
 <meta property="og:type" content="website">
@@ -65,6 +65,12 @@
 
 
 
+  
+
+  <script class="next-config" data-name="enableMath" type="application/json">true</script><script class="next-config" data-name="mathjax" type="application/json">{"enable":true,"tags":"none","js":{"url":"https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js","integrity":"sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI="}}</script>
+<script src="/js/third-party/math/mathjax.js" defer></script>
+
+
 
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
@@ -105,7 +111,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签</a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-self_study"><a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/" rel="section"><i class="fa fa-code fa-fw"></i>self_study</a></li><li class="menu-item menu-item-kaoyan"><a href="/categories/%E8%80%83%E7%A0%94%E6%95%B4%E7%90%86/" rel="section"><i class="fa fa-graduation-cap fa-fw"></i>kaoyan</a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">6</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">5</span></a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
         </a>
@@ -161,6 +167,8 @@
 
         <div class="site-overview-wrap sidebar-panel">
           <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="Rkazusa"
+      src="/images/avatar.jpg">
   <p class="site-author-name" itemprop="name">Rkazusa</p>
   <div class="site-description" itemprop="description">重新出发</div>
 </div>
@@ -168,18 +176,18 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">2</span>
+          <span class="site-state-item-count">5</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
       <div class="site-state-item site-state-categories">
           <a href="/categories/">
-        <span class="site-state-item-count">4</span>
+        <span class="site-state-item-count">6</span>
         <span class="site-state-item-name">分类</span></a>
       </div>
       <div class="site-state-item site-state-tags">
           <a href="/tags/">
-        <span class="site-state-item-count">6</span>
+        <span class="site-state-item-count">9</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -187,6 +195,10 @@
 
         </div>
       </div>
+        <div class="back-to-top animated" role="button" aria-label="返回顶部">
+          <i class="fa fa-arrow-up"></i>
+          <span>0%</span>
+        </div>
     </div>
 
     
@@ -205,10 +217,10 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/LeetCode/%E6%95%B0%E7%BB%84/LeetCode-1-%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/">
+    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/uncategorized/index-guide/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="image" content="/images/avatar.jpg">
       <meta itemprop="name" content="Rkazusa">
     </span>
 
@@ -223,7 +235,7 @@
     </span>
       <header class="post-header">
         <h2 class="post-title" itemprop="name headline">
-          <a href="/LeetCode/%E6%95%B0%E7%BB%84/LeetCode-1-%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/" class="post-title-link" itemprop="url">LeetCode 1. 两数之和</a>
+          <a href="/uncategorized/index-guide/" class="post-title-link" itemprop="url">欢迎来到 Rkazusa 的知识库</a>
         </h2>
 
         <div class="post-meta-container">
@@ -233,28 +245,9 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">发表于</span>
+      
 
-      <time title="创建时间：2025-01-29 00:00:00" itemprop="dateCreated datePublished" datetime="2025-01-29T00:00:00+08:00">2025-01-29</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar-check"></i>
-      </span>
-      <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-01-29 02:13:26" itemprop="dateModified" datetime="2026-01-29T02:13:26+08:00">2026-01-29</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-folder"></i>
-      </span>
-      <span class="post-meta-item-text">分类于</span>
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/LeetCode/" itemprop="url" rel="index"><span itemprop="name">LeetCode</span></a>
-        </span>
-          ，
-        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/LeetCode/%E6%95%B0%E7%BB%84/" itemprop="url" rel="index"><span itemprop="name">数组</span></a>
-        </span>
+      <time title="创建时间：2026-01-29 00:00:00 / 修改时间：18:59:52" itemprop="dateCreated datePublished" datetime="2026-01-29T00:00:00+08:00">2026-01-29</time>
     </span>
 
   
@@ -267,39 +260,125 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h2 id="题目描述"><a href="#题目描述" class="headerlink" title="题目描述"></a>题目描述</h2><p>给定一个整数数组 <code>nums</code> 和一个整数目标值 <code>target</code>，请你在该数组中找出和为目标值的那两个整数，并返回它们的数组下标。</p>
-<h2 id="解题思路"><a href="#解题思路" class="headerlink" title="解题思路"></a>解题思路</h2><h3 id="方法一：暴力枚举"><a href="#方法一：暴力枚举" class="headerlink" title="方法一：暴力枚举"></a>方法一：暴力枚举</h3><p>两层循环遍历所有可能的组合。</p>
-<ul>
-<li>时间复杂度：O(n²)</li>
-<li>空间复杂度：O(1)</li>
-</ul>
-<h3 id="方法二：哈希表"><a href="#方法二：哈希表" class="headerlink" title="方法二：哈希表"></a>方法二：哈希表</h3><p>遍历数组时，用哈希表记录已遍历元素的值和下标。对于当前元素，检查 <code>target - nums[i]</code> 是否在哈希表中。</p>
-<ul>
-<li>时间复杂度：O(n)</li>
-<li>空间复杂度：O(n)</li>
-</ul>
-<h2 id="代码实现"><a href="#代码实现" class="headerlink" title="代码实现"></a>代码实现</h2><figure class="highlight cpp"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">class</span> <span class="title class_">Solution</span> &#123;</span><br><span class="line"><span class="keyword">public</span>:</span><br><span class="line">    <span class="function">vector&lt;<span class="type">int</span>&gt; <span class="title">twoSum</span><span class="params">(vector&lt;<span class="type">int</span>&gt;&amp; nums, <span class="type">int</span> target)</span> </span>&#123;</span><br><span class="line">        unordered_map&lt;<span class="type">int</span>, <span class="type">int</span>&gt; map;</span><br><span class="line">        <span class="keyword">for</span> (<span class="type">int</span> i = <span class="number">0</span>; i &lt; nums.<span class="built_in">size</span>(); i++) &#123;</span><br><span class="line">            <span class="keyword">if</span> (map.<span class="built_in">count</span>(target - nums[i])) &#123;</span><br><span class="line">                <span class="keyword">return</span> &#123;map[target - nums[i]], i&#125;;</span><br><span class="line">            &#125;</span><br><span class="line">            map[nums[i]] = i;</span><br><span class="line">        &#125;</span><br><span class="line">        <span class="keyword">return</span> &#123;&#125;;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;;</span><br></pre></td></tr></table></figure>
+          <style>
+  /* 1. 全局背景：建议使用一张深色或极简风的图片作为背景，呼应冬马头像 */
+  body {
+    background: url("/images/touma.jpg") !important; /* 请确保 D:\my-note\source\images\touma.jpg 存在 */
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    background-position: center !important;
+    background-size: cover !important;
+  }
 
-<h2 id="复杂度分析"><a href="#复杂度分析" class="headerlink" title="复杂度分析"></a>复杂度分析</h2><table>
-<thead>
-<tr>
-<th>方法</th>
-<th>时间复杂度</th>
-<th>空间复杂度</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>暴力枚举</td>
-<td>O(n²)</td>
-<td>O(1)</td>
-</tr>
-<tr>
-<td>哈希表</td>
-<td>O(n)</td>
-<td>O(n)</td>
-</tr>
-</tbody></table>
-<h2 id="总结"><a href="#总结" class="headerlink" title="总结"></a>总结</h2><p>这道题是哈希表的经典应用，核心思想是用空间换时间。</p>
+  /* 2. 内容区域透明化：让背景隐约可见 */
+  .main-inner, 
+  .header-inner, 
+  .post-block, 
+  .sidebar-inner, 
+  .footer-inner,
+  .comments {
+    background: rgba(255, 255, 255, 0.7) !important; /* 降低不透明度至 0.7 */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2) !important;
+    border-radius: 15px !important;
+    backdrop-filter: blur(4px); /* 内容区微弱毛玻璃 */
+  }
+
+  /* 3. 侧边栏头像美化：为冬马头像增加蓝色呼吸发光效果 */
+  .site-author-image {
+    border: 2px solid #3b82f6 !important;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.6);
+    transition: transform 0.5s ease-in-out;
+  }
+  .site-author-image:hover {
+    transform: rotate(360deg); /* 悬停旋转 */
+  }
+
+  /* 4. 头部导航栏透明化 */
+  .site-brand-container {
+    background: rgba(0, 0, 0, 0.4) !important;
+    backdrop-filter: blur(8px);
+  }
+
+  /* 5. 首页卡片容器布局 */
+  .card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+  }
+
+  /* 6. 卡片视觉设计：增强磨砂玻璃质感 */
+  .nav-card {
+    background: rgba(255, 255, 255, 0.8) !important;
+    border-radius: 16px;
+    padding: 25px;
+    text-align: center;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    text-decoration: none !important;
+    color: #222 !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(12px);
+  }
+
+  .nav-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    border-color: #3b82f6 !important;
+    background: rgba(255, 255, 255, 0.9) !important;
+  }
+
+  .nav-card i {
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    display: block;
+    color: #3b82f6;
+  }
+
+  .nav-card h3 {
+    margin: 10px 0;
+    font-size: 1.3em;
+    font-weight: bold;
+    color: #1a1a1a;
+  }
+
+  .nav-card p {
+    font-size: 0.95em;
+    color: #444;
+    line-height: 1.5;
+  }
+</style>
+
+<div class="card-container">
+  <a href="/categories/自学记录/CPP/" class="nav-card">
+    <i class="fa fa-code"></i>
+    <h3>C++ 核心笔记</h3>
+    <p>从语法基础到 STL、C++20 新特性</p>
+  </a>
+
+  <a href="/categories/自学记录/CS61C/" class="nav-card">
+    <i class="fa fa-microchip"></i>
+    <h3>CS61C 硬件基础</h3>
+    <p>计算机组成原理、RISC-V 与内存层级</p>
+  </a>
+
+  <a href="/categories/考研整理/数学/" class="nav-card">
+    <i class="fa fa-calculator"></i>
+    <h3>考研数学整理</h3>
+    <p>高等数学、线性代数、概率论公式汇总</p>
+  </a>
+
+  <a href="/categories/自学记录/力扣刷题/" class="nav-card">
+    <i class="fa fa-laptop-code"></i>
+    <h3>力扣刷题日记</h3>
+    <p>算法面试题分类拆解与思路总结</p>
+  </a>
+</div>
+
+<hr>
+<blockquote>
+<p><strong>💡 快速指引</strong>：点击上方卡片进入专题。侧边栏头像已更新，可悬停交互。</p>
+</blockquote>
 
       
     </div>
@@ -326,10 +405,10 @@
   
 
   <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
-    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/CS61C/Lecture-Notes/cs61c/">
+    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CPP/C-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/">
 
     <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
-      <meta itemprop="image" content="/images/avatar.gif">
+      <meta itemprop="image" content="/images/avatar.jpg">
       <meta itemprop="name" content="Rkazusa">
     </span>
 
@@ -344,7 +423,7 @@
     </span>
       <header class="post-header">
         <h2 class="post-title" itemprop="name headline">
-          <a href="/CS61C/Lecture-Notes/cs61c/" class="post-title-link" itemprop="url">CS61C Lecture 1 - Number Representation</a>
+          <a href="/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CPP/C-%E5%AD%A6%E4%B9%A0%E8%B7%AF%E7%BA%BF%E4%B8%8E%E7%8E%AF%E5%A2%83%E6%90%AD%E5%BB%BA/" class="post-title-link" itemprop="url">C++ 学习路线与环境搭建</a>
         </h2>
 
         <div class="post-meta-container">
@@ -354,15 +433,9 @@
         <i class="far fa-calendar"></i>
       </span>
       <span class="post-meta-item-text">发表于</span>
+      
 
-      <time title="创建时间：2025-01-29 00:00:00" itemprop="dateCreated datePublished" datetime="2025-01-29T00:00:00+08:00">2025-01-29</time>
-    </span>
-    <span class="post-meta-item">
-      <span class="post-meta-item-icon">
-        <i class="far fa-calendar-check"></i>
-      </span>
-      <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-01-29 02:13:25" itemprop="dateModified" datetime="2026-01-29T02:13:25+08:00">2026-01-29</time>
+      <time title="创建时间：2026-01-29 00:00:00 / 修改时间：18:17:56" itemprop="dateCreated datePublished" datetime="2026-01-29T00:00:00+08:00">2026-01-29</time>
     </span>
     <span class="post-meta-item">
       <span class="post-meta-item-icon">
@@ -370,11 +443,11 @@
       </span>
       <span class="post-meta-item-text">分类于</span>
         <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/CS61C/" itemprop="url" rel="index"><span itemprop="name">CS61C</span></a>
+          <a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/" itemprop="url" rel="index"><span itemprop="name">自学记录</span></a>
         </span>
           ，
         <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
-          <a href="/categories/CS61C/Lecture-Notes/" itemprop="url" rel="index"><span itemprop="name">Lecture Notes</span></a>
+          <a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CPP/" itemprop="url" rel="index"><span itemprop="name">CPP</span></a>
         </span>
     </span>
 
@@ -388,38 +461,273 @@
     
     
     <div class="post-body" itemprop="articleBody">
-          <h2 id="本节要点"><a href="#本节要点" class="headerlink" title="本节要点"></a>本节要点</h2><ul>
-<li>二进制表示</li>
-<li>有符号数与无符号数</li>
-<li>补码表示法</li>
+          <p>这是我的 C++ 自学模块首页。</p>
+<h2 id="学习计划"><a href="#学习计划" class="headerlink" title="学习计划"></a>学习计划</h2><ul>
+<li><input disabled="" type="checkbox"> 基础语法</li>
+<li><input disabled="" type="checkbox"> STL 容器</li>
+<li><input disabled="" type="checkbox"> 智能指针</li>
 </ul>
-<h2 id="内容笔记"><a href="#内容笔记" class="headerlink" title="内容笔记"></a>内容笔记</h2><h3 id="1-二进制基础"><a href="#1-二进制基础" class="headerlink" title="1. 二进制基础"></a>1. 二进制基础</h3><p>计算机使用二进制是因为…</p>
-<h3 id="2-补码表示"><a href="#2-补码表示" class="headerlink" title="2. 补码表示"></a>2. 补码表示</h3><p>补码的计算方法：取反加一</p>
-<p>$$<br>-x &#x3D; \sim x + 1<br>$$</p>
-<h2 id="重要公式"><a href="#重要公式" class="headerlink" title="重要公式"></a>重要公式</h2><table>
-<thead>
-<tr>
-<th>概念</th>
-<th>公式</th>
-</tr>
-</thead>
-<tbody><tr>
-<td>n位无符号数范围</td>
-<td>$[0, 2^n - 1]$</td>
-</tr>
-<tr>
-<td>n位有符号数范围</td>
-<td>$[-2^{n-1}, 2^{n-1} - 1]$</td>
-</tr>
-</tbody></table>
-<h2 id="课后思考"><a href="#课后思考" class="headerlink" title="课后思考"></a>课后思考</h2><ol>
-<li>为什么补码可以统一加减法？</li>
-<li>…</li>
+<blockquote>
+<p>提示：该文章已自动归类到“自学记录”下的“CPP”子类中。</p>
+</blockquote>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CS61C/CS61C-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E7%AC%94%E8%AE%B0/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpg">
+      <meta itemprop="name" content="Rkazusa">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="CS自学记录">
+      <meta itemprop="description" content="重新出发">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | CS自学记录">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CS61C/CS61C-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E7%AC%94%E8%AE%B0/" class="post-title-link" itemprop="url">CS61C 计算机组成原理笔记</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-01-29 00:00:00 / 修改时间：18:18:01" itemprop="dateCreated datePublished" datetime="2026-01-29T00:00:00+08:00">2026-01-29</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/" itemprop="url" rel="index"><span itemprop="name">自学记录</span></a>
+        </span>
+          ，
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/CS61C/" itemprop="url" rel="index"><span itemprop="name">CS61C</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>记录伯克利 CS61C 课程的学习过程。</p>
+<h2 id="核心知识点"><a href="#核心知识点" class="headerlink" title="核心知识点"></a>核心知识点</h2><ol>
+<li>C Language</li>
+<li>RISC-V Assembly</li>
+<li>Memory Hierarchy</li>
 </ol>
-<h2 id="相关资源"><a href="#相关资源" class="headerlink" title="相关资源"></a>相关资源</h2><ul>
-<li><a href="%E9%93%BE%E6%8E%A5">课程视频</a></li>
-<li><a href="%E9%93%BE%E6%8E%A5">课程 PPT</a></li>
-</ul>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98%EF%BC%9A%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpg">
+      <meta itemprop="name" content="Rkazusa">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="CS自学记录">
+      <meta itemprop="description" content="重新出发">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | CS自学记录">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98%EF%BC%9A%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C/" class="post-title-link" itemprop="url">力扣刷题：两数之和</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-01-29 00:00:00 / 修改时间：18:18:05" itemprop="dateCreated datePublished" datetime="2026-01-29T00:00:00+08:00">2026-01-29</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/" itemprop="url" rel="index"><span itemprop="name">自学记录</span></a>
+        </span>
+          ，
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%87%AA%E5%AD%A6%E8%AE%B0%E5%BD%95/%E5%8A%9B%E6%89%A3%E5%88%B7%E9%A2%98/" itemprop="url" rel="index"><span itemprop="name">力扣刷题</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <h2 id="题目描述"><a href="#题目描述" class="headerlink" title="题目描述"></a>题目描述</h2><p>给定一个整数数组 <code>nums</code> 和一个整数目标值 <code>target</code>…</p>
+<h2 id="解题思路"><a href="#解题思路" class="headerlink" title="解题思路"></a>解题思路</h2><p>使用哈希表可以将时间复杂度优化至 $O(n)$。</p>
+<pre><code class="language-cpp">// 示例代码
+</code></pre>
+
+      
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+        <div class="post-eof"></div>
+      
+    </footer>
+  </article>
+</div>
+
+
+
+
+    
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="">
+    <link itemprop="mainEntityOfPage" href="https://ok3r1n.github.io/%E8%80%83%E7%A0%94%E6%95%B4%E7%90%86/%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%9A%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F%E6%B1%87%E6%80%BB/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/images/avatar.jpg">
+      <meta itemprop="name" content="Rkazusa">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="CS自学记录">
+      <meta itemprop="description" content="重新出发">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content=" | CS自学记录">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h2 class="post-title" itemprop="name headline">
+          <a href="/%E8%80%83%E7%A0%94%E6%95%B4%E7%90%86/%E6%95%B0%E5%AD%A6/%E8%80%83%E7%A0%94%E6%95%B0%E5%AD%A6%EF%BC%9A%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E5%85%AC%E5%BC%8F%E6%B1%87%E6%80%BB/" class="post-title-link" itemprop="url">考研数学：高等数学公式汇总</a>
+        </h2>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-01-29 00:00:00 / 修改时间：18:18:21" itemprop="dateCreated datePublished" datetime="2026-01-29T00:00:00+08:00">2026-01-29</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%80%83%E7%A0%94%E6%95%B4%E7%90%86/" itemprop="url" rel="index"><span itemprop="name">考研整理</span></a>
+        </span>
+          ，
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E8%80%83%E7%A0%94%E6%95%B4%E7%90%86/%E6%95%B0%E5%AD%A6/" itemprop="url" rel="index"><span itemprop="name">数学</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody">
+          <p>这里汇总考研数学的高频公式。</p>
+<h2 id="泰勒公式"><a href="#泰勒公式" class="headerlink" title="泰勒公式"></a>泰勒公式</h2><p>当 $x \to 0$ 时：<br>$$ e^x &#x3D; 1 + x + \frac{x^2}{2!} + \dots + \frac{x^n}{n!} + o(x^n) $$</p>
 
       
     </div>
@@ -453,8 +761,6 @@
     </span>
     <span class="author" itemprop="copyrightHolder">Rkazusa</span>
   </div>
-  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
-  </div>
 
     </div>
   </footer>
@@ -466,10 +772,6 @@
     <span class="toggle-line"></span>
   </div>
   <div class="sidebar-dimmer"></div>
-  <div class="back-to-top" role="button" aria-label="返回顶部">
-    <i class="fa fa-arrow-up fa-lg"></i>
-    <span>0%</span>
-  </div>
   <div class="reading-progress-bar"></div>
 
 <noscript>
